@@ -52,6 +52,7 @@ The output included PDF and PDF-OpenCL formats.
 5. PDF Hash Extraction
 
 I used the OnlineHashCrack PDF Hash Extractor to extract the hash from the password-protected PDF document.
+https://www.onlinehashcrack.com/tools-pdf-hash-extractor.php
 
 The extracted hash was copied into a text file named:
 
