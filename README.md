@@ -106,9 +106,14 @@ Through this practical, I gained hands-on experience with:
 - Observing the password-cracking process.
 - Troubleshooting an issue involving PDF hash support.
 
-10. Screenshots
+ 10. Practical Screenshots
 
-Screenshots documenting the installation, hash extraction, cracking process, and successful result are included in the "screenshots" folder.
+The following screenshots document the steps and results of this practical.
+
+![Screenshot 1](Screenshots/PXL_20261127_141617775~2.jpg)
+![Screenshot 2](Screenshots/PXL_20261127_223949299~2.jpg)
+![Screenshot 3](Screenshots/PXL_20261127_225803020~2.jpg)
+![Screenshot 4](Screenshots/PXL_20261127_234331791~3.jpg)
 
 11. Conclusion
 
